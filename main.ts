@@ -5,10 +5,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PITCH = [
-  "Name: Ghost Lap",
-  "Hook: A one-minute obstacle race where the rival trying to knock you off the perfect line is you — your previous run, replayed as a ghost.",
-  "Core loop: Sprint, wall-jump and dash through a tiny course in 30 seconds, dodging your ghost as it retraces your last run's exact moves and bumps you wide whenever you touch it.",
-  "Why replay: The rival is never the same twice, because it is always your last run; beat it and the ghost gets faster and the course grows a new trap, so every slip you make today becomes tomorrow's opponent.",
+  "Name: Secondhand Spells",
+  "Hook: You run a pawn shop for cursed objects, and every customer's problem can only be solved by bolting two of them together into one improvised spell.",
+  "Core loop: A customer arrives with a problem; in 30 seconds you grab two items off the shelves — a weeping teapot, a haunted umbrella — combine them, and watch the spell either fix everything or make it gloriously worse.",
+  "Why replay: The shelves restock with random cursed junk every run and each customer brings a new problem, so the winning combinations are never the same twice — and the disasters are half the fun.",
 ].join("\n");
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
